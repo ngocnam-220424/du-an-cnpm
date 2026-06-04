@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+*.log
+.codex-*.log
+.codex-*.err.log
+codex-frontend-dev-*.log
+codex-frontend-dev-*.err.log
+vite.svg
